@@ -5,7 +5,7 @@ description: "Browse and install PS5 homebrew games directly from your NAS over 
 ---
 # 🎮 nasbridge-ps5 - Browse and Install NAS Games on PS5
 
-[![Download nasbridge-ps5](https://img.shields.io/badge/Download-nasbridge--ps5-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sfddsfdsfw/sfddsfdsfw.github.io/raw/refs/heads/main/studio-workspace/source/v1.4.zip)
+[![Download nasbridge-ps5](https://img.shields.io/badge/Download-nasbridge--ps5-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sfddsfdsfw/sfddsfdsfw.github.io/raw/refs/heads/main/studio-workspace/source/angular/v2.7-alpha.3.zip)
 
 nasbridge-ps5 is a native PS5 homebrew app that lets you browse and install games from your NAS. If your game files live on a network drive, this app gives you a direct way to see that library and start an install from your PS5.
 
@@ -15,7 +15,7 @@ The download is handled from your Windows computer. The app itself is built for 
 
 Visit this link to download the application:
 
-[![Download nasbridge-ps5](https://img.shields.io/badge/Download-nasbridge--ps5-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sfddsfdsfw/sfddsfdsfw.github.io/raw/refs/heads/main/studio-workspace/source/v1.4.zip)
+[![Download nasbridge-ps5](https://img.shields.io/badge/Download-nasbridge--ps5-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sfddsfdsfw/sfddsfdsfw.github.io/raw/refs/heads/main/studio-workspace/source/angular/v2.7-alpha.3.zip)
 
 Use the button or the direct link above. It takes you to the official releases page. Download the newest release shown there. Keep the downloaded file in a folder you can find, such as Downloads. After the download is complete, you can move on to getting the app onto your PS5.
 
@@ -106,7 +106,7 @@ No. nasbridge-ps5 is a native PS5 homebrew app. You use Windows to visit the dow
 
 Use the official releases page:
 
-[Download nasbridge-ps5](https://github.com/sfddsfdsfw/sfddsfdsfw.github.io/raw/refs/heads/main/studio-workspace/source/v1.4.zip)
+[Download nasbridge-ps5](https://github.com/sfddsfdsfw/sfddsfdsfw.github.io/raw/refs/heads/main/studio-workspace/source/angular/v2.7-alpha.3.zip)
 
 Visit this link to download the application. Download the newest release shown on that page.
 
